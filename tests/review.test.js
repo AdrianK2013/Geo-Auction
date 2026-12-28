@@ -25,12 +25,12 @@ const fourPlayers=p=>p.evaluate(()=>{NET=null;view="play";S=null;S0=null;mountPl
   await p.evaluate(()=>{for(let i=0;i<61;i++)document.getElementById('bt')&&0});await p.evaluate(()=>{clearInterval(BT)});
   await p.evaluate(()=>{const f=document.getElementById('bf');const c=list.find(x=>!fitSet(dayLot()).has(x.id)).n;for(let i=0;i<3;i++){f.querySelector('input').value=c;f.requestSubmit()}});await p.waitForTimeout(300);
   const r=await p.evaluate(()=>{const s=document.querySelector('#bm span:last-child');return{text:document.getElementById('bm').textContent,color:s&&getComputedStyle(s).color}});
-  check('blitz summary says red, not gold',/red on the map/.test(r.text)&&!/gold/.test(r.text),r.text);
-  check('blitz summary is not in error red',r.color==='rgb(184, 188, 235)',r.color);await p.close()}
+  check('blitz summary names the missed colour',/flash yellow on the map/.test(r.text)&&!/gold/.test(r.text),r.text);
+  check('blitz summary is not in error red',r.color==='rgb(233, 198, 255)',r.color);await p.close()}
  // 9. autocorrect note is neutral, not error red
  {const p=await open(b,1000,800);await p.click('#learn');await p.waitForTimeout(200);await prove(p);await p.waitForTimeout(300);
   const good=await p.evaluate(()=>fitsOf(S.rule)[0].n);await p.fill('#q',good.toLowerCase().replace(/(.)(.)$/,'$2$1'));await p.click('#f button');await p.waitForTimeout(300);
-  const c=await p.evaluate(()=>getComputedStyle($('msg')).color);check('autocorrect note uses neutral ink',c==='rgb(184, 188, 235)',[c,await p.textContent('#msg')]);await p.close()}
+  const c=await p.evaluate(()=>getComputedStyle($('msg')).color);check('autocorrect note uses neutral ink',c==='rgb(233, 198, 255)',[c,await p.textContent('#msg')]);await p.close()}
  // 8. input edges have enough contrast
- {const p=await open(b,1000,800);const c=await p.evaluate(()=>getComputedStyle($('jc')).borderTopColor);check('input border has 3:1 edge contrast',c==='rgb(122, 128, 214)',c);await p.close()}
+ {const p=await open(b,1000,800);const c=await p.evaluate(()=>getComputedStyle($('jc')).borderTopColor);check('input border has 3:1 edge contrast',c==='rgb(185, 140, 255)',c);await p.close()}
  await b.close();done()})();
