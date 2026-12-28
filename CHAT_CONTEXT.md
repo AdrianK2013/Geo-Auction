@@ -95,3 +95,20 @@ The page shows three screens:
 - Sold: a glitchy SOLD sign over the map, and the winner's balloon floats up a step.
 
 Is this the right direction, or what would you change? Once you're happy with it, I'll rebuild the whole game in it and update the live site and the artifact.
+
+🔵 **You:** nah i said i dont want krillion style
+
+🟠 **Claude:** (apologised for misreading, and asked which indie art style is closest: flat and dreamy, hand-drawn ink, neon arcade, or cozy 3D toy)
+
+🔵 **You:** Neon arcade
+
+🟠 **Claude:** Sorry for misreading you before. I've replaced the "Geo-Auction looks" page with a neon arcade look, in the spirit of Hotline Miami and Neon White, with nothing taken from Krillion.
+
+It's loud and fast: a spinning purple-and-pink background with sliding stripes, everything slanted forward, huge leaning lettering with stacked pink and cyan shadows, and a world map that glows and shifts from pink to violet to cyan. Acid yellow marks what matters right now, cyan is for bidding, hot pink is for Prove it.
+
+The page shows three screens:
+- Home: a giant slanted "GEO AUCTION" title and an arcade-style menu (Play, Daily blitz, Friends, Settings).
+- Bidding: the lot as a tilted yellow banner, players lined up like a character-select screen with their bids, a big flashing clock number, and a pulsing Prove it button.
+- Sold: a SOLD! banner slams diagonally across the screen and the map flashes.
+
+Is this the right direction, or what would you change? Once you're happy with it, I'll rebuild the whole game in it and update the live site and the artifact.
