@@ -112,3 +112,17 @@ The page shows three screens:
 - Sold: a SOLD! banner slams diagonally across the screen and the map flashes.
 
 Is this the right direction, or what would you change? Once you're happy with it, I'll rebuild the whole game in it and update the live site and the artifact.
+
+🔵 **You:** this looks good
+
+🟠 **Claude:** The whole game is now rebuilt in the neon arcade look and all the tests pass. Your design plugin's reviewer is checking every screen now; I'll fix what it finds, then update the live site and the artifact.
+
+🟠 **Claude:** The neon arcade look is now live at geoauction.vercel.app, and the Geo-Auction artifact has it too.
+
+The home screen is a single arcade title screen: a giant slanted GEO / AUCTION title with stacked pink and cyan shadows over a faint glowing map, a sample-lot ticker, and an arcade menu with a yellow PLAY, your rivals, Daily blitz, Friends, How to play and the room code. Your passport and wins sit in a small line underneath.
+
+In a match the background spins slowly in purple and pink, the lot is a tilted yellow banner, the players line up like a character-select screen with their bids, the clock is a flashing yellow block, the cyan bid buttons fill the bar, and Prove it pulses pink. When a lot ends, a SOLD! banner slams across the whole screen, the map flashes, and the countries nobody named flash yellow. The lobby, chat, settings, Daily Blitz and pop-ups all match.
+
+Your design plugin's reviewer checked every screen twice and I fixed everything it raised, including the full-screen SOLD banner, bid buttons that fill the bar, keeping home to one screen, removing stray country labels from the home map, and the Animations-off setting now also stopping the spinning background.
+
+Not done yet, for a later pass if you want: the control bar and settings still sit on dark panels, the map colours don't flow yet like in the mockup, and the result gavel could be redrawn.
