@@ -32,3 +32,15 @@ Decisions I made for you:
 Left for later: on phones, the floating Chat button covers the end of "Start the auction" until you scroll a little.
 
 All the work is on the ui-makeover branch and now on GitHub main. I reused your existing AdrianK2013/Geo-Auction repo and Vercel project instead of creating new ones.
+
+🔵 **You:** but it doenst look good now i want yo uto use all my plguisn to make the ui perfect
+
+🟠 **Claude:** I made a mockup page with three new looks for Geo-Auction before touching the game, like you asked. Each shows the same moment (Shark just bid 6, your turn, 4 seconds left) on a laptop and a phone, using the game's real world map.
+
+1. TV scoreboard (the one the design plugin picked): plays like a live sports broadcast. The map fills the screen, players sit in a leaderboard tower, and the lot appears at the bottom like a TV caption. Cobalt sea, white countries, lime for your moves, red for Prove it.
+2. Live bidding app: like eBay or Sotheby's live bidding. Clean white, one huge current-bid number and a feed of who bid what. Polished, but closest to apps you already know.
+3. The usual: bright blue sea, green land, yellow buttons. Familiar, but nearest to the kiddish feel you didn't like.
+
+The mockup's fonts only show properly in the artifact, not in my local check. The plugin's online template library was blocked from this workspace, so these three came from my own list instead of its catalogue.
+
+Which look do you want, or what would you change in one? Once you pick, I'll redo the whole game in it and update the live site and artifact.
