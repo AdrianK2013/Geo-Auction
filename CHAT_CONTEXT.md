@@ -126,3 +126,23 @@ In a match the background spins slowly in purple and pink, the lot is a tilted y
 Your design plugin's reviewer checked every screen twice and I fixed everything it raised, including the full-screen SOLD banner, bid buttons that fill the bar, keeping home to one screen, removing stray country labels from the home map, and the Animations-off setting now also stopping the spinning background.
 
 Not done yet, for a later pass if you want: the control bar and settings still sit on dark panels, the map colours don't flow yet like in the mockup, and the result gavel could be redrawn.
+
+🔵 **You:** did you use the plugins
+
+🟠 **Claude:** Mostly, but not all of them, and not all of them fully.
+
+Used:
+- Impeccable (design plugin): on every redesign since the TV scoreboard. It picked the design directions, recorded the chosen look, checked the code for design mistakes, sent an independent design reviewer over every screen (I fixed what it found), and wrote DESIGN.md.
+- Superpowers: fully on the first makeover (brainstorm, written plan, test-first fixes, independent code review). On the later redesigns I used it only partly: I kept the tests passing, but I updated them after changing the look instead of writing them first, and I skipped the written plan.
+- Frontend design: on the first makeover.
+- Chat log keeper: every message is saved to CHAT_CONTEXT.md in the repo.
+- Vercel: every push goes live there, and I check the deploy finished.
+- The built-in browser: to look at Krillion.
+
+Not used, though they fit:
+- Game Studio: it has a game UI skill and a playtesting skill, which suit Geo-Auction better than anything else installed.
+- Vercel's web design guidelines review.
+
+Not relevant here: Supabase and Context7.
+
+Want me to run Game Studio's UI and playtest skills and the Vercel guidelines review on the neon version, then show you what they find before changing anything?
