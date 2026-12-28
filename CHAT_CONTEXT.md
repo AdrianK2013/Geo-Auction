@@ -78,3 +78,20 @@ The design plugin also wrote a DESIGN.md in the repo that records the colours, f
 Krillion is pixel-art ocean diving, so none of these copies it. The fonts only show properly in the artifact, not in my local check.
 
 Which look do you want, or what would you change in one? Once you pick, I'll redo the whole game in it and update the live site and the artifact.
+
+🔵 **You:** none
+
+🟠 **Claude:** (asked what put them off all three looks, what they like about Krillion, and for an example)
+
+🔵 **You:** Wrong art style, Wrong colours, Not fun or exciting enough, Too different from Krillion
+
+🟠 **Claude:** I looked at Krillion itself in your browser and redid the "Geo-Auction looks" page as one new direction that sits much closer to it.
+
+Krillion sinks you down into the ocean. This version of Geo-Auction goes the other way: every lot you win lifts your pixel balloon higher, from a pink sunset sky up into space, and the first player to reach orbit wins. It uses Krillion's kind of style: pixel-art sky with dithered colour bands, drifting pixel clouds and twinkling stars, the glitchy pink-and-cyan title, glowing cyan outlined boxes, old-TV scanlines and spaced-out pixel lettering.
+
+The page shows three screens:
+- Home: a sunset launch field with your balloon, the big "GEO-AUCTION" title, and a huge "Begin ascent" button, with Daily blitz and Play with friends under it.
+- Bidding: the lot on top, a pixel world map in a glowing box, and an "Ascent" box where each player's balloon sits at the height of the lots they've won. The clock is a draining pixel bar.
+- Sold: a glitchy SOLD sign over the map, and the winner's balloon floats up a step.
+
+Is this the right direction, or what would you change? Once you're happy with it, I'll rebuild the whole game in it and update the live site and the artifact.
