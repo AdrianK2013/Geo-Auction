@@ -44,3 +44,21 @@ All the work is on the ui-makeover branch and now on GitHub main. I reused your 
 The mockup's fonts only show properly in the artifact, not in my local check. The plugin's online template library was blocked from this workspace, so these three came from my own list instead of its catalogue.
 
 Which look do you want, or what would you change in one? Once you pick, I'll redo the whole game in it and update the live site and artifact.
+
+🔵 **You:** tv scoreboard
+
+🟠 **Claude:** The TV scoreboard look is now live at geoauction.vercel.app, and the Geo-Auction artifact has it too.
+
+Each round now plays like a sports broadcast. The world map fills a cobalt stage with white countries. Players sit in a leaderboard in the bottom corner, which shows the lot number, the target and everyone's current bid. The lot appears as a white TV caption with a lime LOT tab, right on top of a navy control bar with lime bid buttons and a red Prove it. An on-air clock sits in the top bar. SOLD is a red broadcast graphic, and the result gavel is redrawn in white and lime.
+
+The home screen has the same stage: a big headline and Play now on the caption, a ticker of sample lots underneath, the game modes listed below, and a "how a lot works" panel. The lobby, settings, chat, Daily Blitz and pop-ups all use the new look. It works on phones and laptops; on phones the leaderboard becomes a strip across the top of the map.
+
+Your design plugin's reviewer checked every screen twice. I fixed everything it raised. That included moving the clock to the top bar, adding bids to the leaderboard, redrawing the gavel, removing the little labels above each mode, giving new players a proper "197 countries to collect" line instead of rows of zeros, adding a seats list to the lobby, and moving the phone Chat button so it no longer covers the lobby settings.
+
+Decisions I made for you:
+- The leaderboard sits bottom-left over the empty Pacific, not top-left as in the mockup, so it doesn't cover Alaska and Canada, which are often answers.
+- Players stay in seat order instead of jumping around as bids change.
+- The red is slightly deeper than in the mockup so white text on it stays readable.
+- Mute and Remove stay in the chat's Players list only.
+
+The design plugin also wrote a DESIGN.md in the repo that records the colours, fonts and rules, so future changes keep the same look.
