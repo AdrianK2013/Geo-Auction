@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T10:07:17.171165+00:00",
+  "title": "Design System: Geo-Auction",
+  "extensions": {
+    "colorMeta": {
+      "indigo-night": {
+        "role": "neutral",
+        "displayName": "Indigo Night",
+        "canonical": "#0B0D2E",
+        "tonalRamp": [
+          "#060625",
+          "#1D2241",
+          "#3A405D",
+          "#5A607A",
+          "#7C8198",
+          "#A0A4B6",
+          "#C5C8D5",
+          "#EBEEFA"
+        ]
+      },
+      "cobalt-stage": {
+        "role": "neutral",
+        "displayName": "Cobalt Stage",
+        "canonical": "#2B2F8E",
+        "tonalRamp": [
+          "#07003B",
+          "#171365",
+          "#2D3390",
+          "#4B58AB",
+          "#6E7CC6",
+          "#93A1E0",
+          "#BAC6FB",
+          "#E2EDFF"
+        ]
+      },
+      "navy-bar": {
+        "role": "neutral",
+        "displayName": "Navy Bar",
+        "canonical": "#0E1033",
+        "tonalRamp": [
+          "#060625",
+          "#1D2143",
+          "#3A3F5F",
+          "#5A5F7C",
+          "#7C8199",
+          "#A0A4B8",
+          "#C5C8D7",
+          "#EBEEFA"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "#12154A",
+        "tonalRamp": [
+          "#05022F",
+          "#181E51",
+          "#353E6D",
+          "#555E89",
+          "#7780A5",
+          "#9CA4C2",
+          "#C2C8DF",
+          "#E9EEFF"
+        ]
+      },
+      "panel-raised": {
+        "role": "neutral",
+        "displayName": "Panel Raised",
+        "canonical": "#1B1F5C",
+        "tonalRamp": [
+          "#050131",
+          "#181B57",
+          "#333C74",
+          "#535D90",
+          "#7580AC",
+          "#9AA3C8",
+          "#C0C8E5",
+          "#E8EEFF"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#2F3486",
+        "tonalRamp": [
+          "#060034",
+          "#19185D",
+          "#303687",
+          "#4F59A3",
+          "#717DBE",
+          "#96A1DA",
+          "#BCC6F5",
+          "#E4EDFF"
+        ]
+      },
+      "edge": {
+        "role": "neutral",
+        "displayName": "Edge",
+        "canonical": "#7A80D6",
+        "tonalRamp": [
+          "#070623",
+          "#1E1F49",
+          "#383B72",
+          "#55599D",
+          "#7379CB",
+          "#969DED",
+          "#BBC3FF",
+          "#E2EAFF"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "#B8BCEB",
+        "tonalRamp": [
+          "#0A0A13",
+          "#232432",
+          "#3E4055",
+          "#5C5F7A",
+          "#7C7FA1",
+          "#9EA1CB",
+          "#C1C5F3",
+          "#E7EBFF"
+        ]
+      },
+      "caption": {
+        "role": "neutral",
+        "displayName": "Caption",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "caption-muted": {
+        "role": "neutral",
+        "displayName": "Caption Muted",
+        "canonical": "#4E5390",
+        "tonalRamp": [
+          "#070625",
+          "#1E1F49",
+          "#383C70",
+          "#555B97",
+          "#777DB4",
+          "#9AA1D2",
+          "#C0C6F0",
+          "#E7ECFF"
+        ]
+      },
+      "lime": {
+        "role": "primary",
+        "displayName": "Broadcast Lime",
+        "canonical": "#C6F432",
+        "tonalRamp": [
+          "#070E00",
+          "#202A02",
+          "#394907",
+          "#556B0F",
+          "#738F18",
+          "#92B522",
+          "#B2DC2C",
+          "#D6FF58"
+        ]
+      },
+      "lime-hover": {
+        "role": "primary",
+        "displayName": "Broadcast Lime Hover",
+        "canonical": "#D6FA5E",
+        "tonalRamp": [
+          "#090E00",
+          "#21290B",
+          "#3C4817",
+          "#596925",
+          "#788D33",
+          "#98B242",
+          "#B9D951",
+          "#DDFF6A"
+        ]
+      },
+      "sold-red": {
+        "role": "secondary",
+        "displayName": "SOLD Red",
+        "canonical": "#E5243B",
+        "tonalRamp": [
+          "#2C0000",
+          "#570000",
+          "#860010",
+          "#B70327",
+          "#E82E40",
+          "#FF696C",
+          "#FF9A98",
+          "#FFC9C5"
+        ]
+      },
+      "sold-red-pressed": {
+        "role": "secondary",
+        "displayName": "SOLD Red Pressed",
+        "canonical": "#C91A2F",
+        "tonalRamp": [
+          "#2D0000",
+          "#570000",
+          "#85000F",
+          "#B60B26",
+          "#DC454A",
+          "#FA7674",
+          "#FFA49F",
+          "#FFD1CC"
+        ]
+      },
+      "alert-red": {
+        "role": "secondary",
+        "displayName": "Alert Red",
+        "canonical": "#FF6B6B",
+        "tonalRamp": [
+          "#210001",
+          "#480A0E",
+          "#732123",
+          "#A1393B",
+          "#D15353",
+          "#FF6F6F",
+          "#FF9D99",
+          "#FFCAC5"
+        ]
+      },
+      "player-lime": {
+        "role": "tertiary",
+        "displayName": "Player Lime",
+        "canonical": "#C6F432",
+        "tonalRamp": [
+          "#070E00",
+          "#202A02",
+          "#394907",
+          "#556B0F",
+          "#738F18",
+          "#92B522",
+          "#B2DC2C",
+          "#D6FF58"
+        ]
+      },
+      "player-cyan": {
+        "role": "tertiary",
+        "displayName": "Player Cyan",
+        "canonical": "#34D1FF",
+        "tonalRamp": [
+          "#000E17",
+          "#002A39",
+          "#004A5E",
+          "#026C87",
+          "#1590B2",
+          "#28B6DE",
+          "#4EDCFF",
+          "#90FFFF"
+        ]
+      },
+      "player-yellow": {
+        "role": "tertiary",
+        "displayName": "Player Yellow",
+        "canonical": "#FFD60A",
+        "tonalRamp": [
+          "#110A00",
+          "#2E2400",
+          "#504100",
+          "#746000",
+          "#9A8000",
+          "#C3A300",
+          "#ECC606",
+          "#FFEC55"
+        ]
+      },
+      "player-violet": {
+        "role": "tertiary",
+        "displayName": "Player Violet",
+        "canonical": "#B88CFF",
+        "tonalRamp": [
+          "#100420",
+          "#2C1946",
+          "#4B336F",
+          "#6D4E9C",
+          "#906BCB",
+          "#B68AFC",
+          "#D8B2FF",
+          "#FBDBFF"
+        ]
+      },
+      "land-1": {
+        "role": "neutral",
+        "displayName": "Land",
+        "canonical": "#EEF0FA",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#252527",
+          "#414245",
+          "#606165",
+          "#818287",
+          "#A3A5AB",
+          "#C7C9D1",
+          "#ECEEF8"
+        ],
+        "landRamp": [
+          "#EEF0FA",
+          "#E2E6F5",
+          "#D6DCF0",
+          "#E8E3F7",
+          "#DDE4F2",
+          "#F1F2F8",
+          "#D9DFF1"
+        ]
+      },
+      "land-dim": {
+        "role": "neutral",
+        "displayName": "Dimmed Land",
+        "canonical": "#4D52B0",
+        "tonalRamp": [
+          "#070031",
+          "#1B1959",
+          "#343685",
+          "#4F54B2",
+          "#7079CD",
+          "#949EE9",
+          "#BAC4FF",
+          "#E2EBFF"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The home lower-third headline only."
+      },
+      "scoreboard": {
+        "displayName": "Scoreboard",
+        "purpose": "The current bid; also lot number, records and room code at their own sizes."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Lot text in the lower-third caption."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Control-bar prompts, mode titles, dialog titles."
+      },
+      "name": {
+        "displayName": "Name",
+        "purpose": "Player names in the tower and the logo."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default reading text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tags, map hint and small button sub-lines."
+      }
+    },
+    "shadows": [
+      {
+        "name": "broadcast-drop",
+        "value": "0 14px 36px -14px rgba(0,0,8,.7)",
+        "purpose": "The single drop under floating broadcast graphics: stage, tower, lower third, SOLD stamp, callout, tooltip, dialogs, chat, toasts."
+      },
+      {
+        "name": "tower-strip",
+        "value": "0 6px 16px -8px rgba(0,0,8,.7)",
+        "purpose": "Phone tower strip across the top of the stage."
+      },
+      {
+        "name": "focus-glow",
+        "value": "0 0 0 3px #c6f43233",
+        "purpose": "Input focus glow in lime."
+      }
+    ],
+    "motion": [
+      {
+        "name": "caption-wipe",
+        "value": "clip-path inset wipe, .55s cubic-bezier(.2,.8,.2,1)",
+        "purpose": "Lot text wipes in from the left."
+      },
+      {
+        "name": "stamp-in",
+        "value": ".45s .75s cubic-bezier(.2,.9,.3,1.2)",
+        "purpose": "SOLD stamp clips in after the gavel lands."
+      },
+      {
+        "name": "gavel-swing",
+        "value": "1.1s cubic-bezier(.5,0,.3,1)",
+        "purpose": "Signature gavel swing with lime ring and tick."
+      },
+      {
+        "name": "callout",
+        "value": "1.7s ease-out",
+        "purpose": "Prove it callout opens from the centre, holds, fades."
+      },
+      {
+        "name": "bid-bump",
+        "value": ".35s cubic-bezier(.2,.8,.2,1)",
+        "purpose": "Current bid drops in and flashes lime."
+      },
+      {
+        "name": "ui-standard",
+        "value": ".15s",
+        "purpose": "Button background, border and colour transitions."
+      },
+      {
+        "name": "timer",
+        "value": "width 1s linear",
+        "purpose": "Bid timer bar."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1000px"
+      },
+      {
+        "name": "tablet",
+        "value": "820px"
+      },
+      {
+        "name": "phone-stage",
+        "value": "720px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "small-phone",
+        "value": "480px"
+      }
+    ],
+    "map": {
+      "sea": "#2B2F8E",
+      "borders": "#2B2F8E",
+      "landRamp": [
+        "#EEF0FA",
+        "#E2E6F5",
+        "#D6DCF0",
+        "#E8E3F7",
+        "#DDE4F2",
+        "#F1F2F8",
+        "#D9DFF1"
+      ],
+      "dimmedLand": "#4D52B0",
+      "silhouette": "#06072A",
+      "graticule": "#ffffff12",
+      "missed": "#FF6B6B",
+      "named": "player colour"
+    }
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default action button on dark surfaces.",
+      "html": "<button class=\"ds-btn\">Open a room</button>",
+      "css": ".ds-btn{font-family:\"Barlow\",\"Helvetica Neue\",Arial,sans-serif;font-weight:600;font-size:16px;line-height:1.15;color:#FFFFFF;background:#1B1F5C;border:1px solid #2F3486;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer;transition:background .15s,border-color .15s,transform .1s}.ds-btn:hover{background:#252A73;border-color:#7A80D6}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #C6F432;outline-offset:2px}"
+    },
+    {
+      "name": "Lime Button",
+      "kind": "button",
+      "refersTo": "button-lime",
+      "description": "Primary action and pressed state; your move.",
+      "html": "<button class=\"ds-btn-lime\">Start today's blitz</button>",
+      "css": ".ds-btn-lime{font-family:\"Barlow\",\"Helvetica Neue\",Arial,sans-serif;font-weight:600;font-size:16px;line-height:1.15;color:#0E1033;background:#C6F432;border:1px solid #C6F432;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer;transition:background .15s,transform .1s}.ds-btn-lime:hover{background:#D6FA5E;border-color:#D6FA5E}.ds-btn-lime:active{transform:translateY(1px)}.ds-btn-lime:focus-visible{outline:2px solid #C6F432;outline-offset:2px}"
+    },
+    {
+      "name": "Prove It Button",
+      "kind": "button",
+      "refersTo": "button-prove",
+      "description": "The red call: Prove it, with a gavel and a sub-line.",
+      "html": "<button class=\"ds-prove\"><span><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M14 4l6 6M11 7l6 6M12.5 5.5l-4 4M17.5 10.5l-4 4M10.5 12.5L4 19\"/><path d=\"M3 21h9\"/></svg>Prove it!</span><small>Make Rookie name 4</small></button>",
+      "css": ".ds-prove{color:#FFFFFF;background:#E5243B;border:1px solid #E5243B;border-radius:8px;padding:12px 22px;min-height:44px;cursor:pointer;transition:background .15s,transform .1s}.ds-prove span{display:flex;align-items:center;justify-content:center;gap:8px;font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:800;font-size:22px;line-height:1.05;letter-spacing:.03em;text-transform:uppercase}.ds-prove small{display:block;font-family:\"Barlow\",\"Helvetica Neue\",Arial,sans-serif;font-weight:500;font-size:13px;margin-top:2px;opacity:.85}.ds-prove:hover{background:#C91A2F;border-color:#C91A2F}.ds-prove:active{transform:translateY(1px)}.ds-prove:focus-visible{outline:2px solid #C6F432;outline-offset:2px}"
+    },
+    {
+      "name": "Bid Paddles",
+      "kind": "button",
+      "refersTo": "bid-paddle",
+      "description": "Lime bid tiles in condensed tabular numerals.",
+      "html": "<div class=\"ds-bids\"><button class=\"ds-paddle\">5</button><button class=\"ds-paddle\">6</button><button class=\"ds-paddle\">8</button></div>",
+      "css": ".ds-bids{display:flex;gap:8px;padding:14px;background:#0E1033}.ds-paddle{font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:800;font-size:28px;line-height:1;font-variant-numeric:tabular-nums;min-width:68px;min-height:44px;padding:8px 14px;color:#0E1033;background:#C6F432;border:1px solid #C6F432;border-radius:8px;cursor:pointer;transition:background .15s,transform .1s}.ds-paddle:hover{background:#D6FA5E}.ds-paddle:active{transform:translateY(1px)}.ds-paddle:focus-visible{outline:2px solid #FFFFFF;outline-offset:2px}"
+    },
+    {
+      "name": "Answer Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Answer and nickname input with lime focus.",
+      "html": "<input class=\"ds-input\" placeholder=\"Name a country\">",
+      "css": ".ds-input{font-family:\"Barlow\",\"Helvetica Neue\",Arial,sans-serif;font-weight:500;font-size:17px;color:#FFFFFF;background:#0B0D2E;border:1px solid #7A80D6;border-radius:8px;padding:10px 12px;min-height:44px;width:100%;box-sizing:border-box;caret-color:#C6F432}.ds-input::placeholder{color:#9196DC}.ds-input:focus,.ds-input:focus-visible{border-color:#C6F432;outline:none;box-shadow:0 0 0 3px #c6f43233}"
+    },
+    {
+      "name": "Lot Caption",
+      "kind": "custom",
+      "refersTo": "lot-caption",
+      "description": "Signature lower third: lime LOT tab, lot text, tag.",
+      "html": "<div class=\"ds-lot\"><div class=\"ds-lotno\"><small>Lot</small><b>1</b></div><div class=\"ds-lot-t\">A country ending in A that uses the euro</div><div class=\"ds-tags\"><span class=\"ds-tag\">Estimate: 6 to 11 answers</span></div></div>",
+      "css": ".ds-lot{display:grid;grid-template-columns:auto minmax(0,1fr) auto;background:#FFFFFF;color:#0E1033;border-radius:10px;overflow:hidden;box-shadow:0 14px 36px -14px rgba(0,0,8,.7)}.ds-lotno{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#C6F432;color:#0E1033;padding:8px 14px;min-width:76px}.ds-lotno small{font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:700;font-size:13px;line-height:1;letter-spacing:.08em;text-transform:uppercase}.ds-lotno b{font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:800;font-size:34px;line-height:1;font-variant-numeric:tabular-nums}.ds-lot-t{display:flex;align-items:center;padding:10px 18px;font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:700;font-size:28px;line-height:1.05}.ds-tags{display:flex;align-items:center;padding:8px 14px}.ds-tag{font-family:\"Barlow\",\"Helvetica Neue\",Arial,sans-serif;font-weight:600;font-size:13px;color:#0E1033;background:#F1F2FB;border:1px solid #CFD2EC;border-radius:5px;padding:3px 9px;white-space:nowrap}"
+    },
+    {
+      "name": "Leaderboard Tower",
+      "kind": "custom",
+      "refersTo": "tower",
+      "description": "Signature timing tower of players; active row flips to white.",
+      "html": "<div class=\"ds-tower\"><div class=\"ds-thd\">Lot 1 <span>First to 5</span></div><div class=\"ds-pad ds-on\" style=\"--c:#C6F432\"><i>P</i><b>Player (you)</b><em>-</em></div><div class=\"ds-pad\" style=\"--c:#34D1FF\"><i>R</i><b>Rookie</b><em>4</em></div></div>",
+      "css": ".ds-tower{width:272px;background:#0E1033;color:#FFFFFF;border-radius:8px;overflow:hidden;box-shadow:0 14px 36px -14px rgba(0,0,8,.7)}.ds-thd{display:flex;justify-content:space-between;font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:700;font-size:13px;line-height:1;letter-spacing:.06em;text-transform:uppercase;color:#9EA3E6;background:#15184A;padding:8px 12px}.ds-thd span{color:#C6F432}.ds-pad{display:grid;grid-template-columns:4px 26px minmax(0,1fr) auto;gap:0 9px;align-items:center;padding:7px 12px 7px 0;border-top:1px solid #1d2060}.ds-pad::before{content:'';align-self:stretch;background:var(--c)}.ds-pad i{width:26px;height:26px;border-radius:5px;background:var(--c);font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:800;font-size:15px;line-height:26px;text-align:center;font-style:normal;color:#0E1033}.ds-pad b{font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:700;font-size:17px;line-height:1.1;letter-spacing:.03em;text-transform:uppercase}.ds-pad em{font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:800;font-size:22px;font-style:normal;font-variant-numeric:tabular-nums}.ds-on{background:#FFFFFF;color:#0E1033}"
+    },
+    {
+      "name": "SOLD Stamp",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Result graphic: red SOLD bar over a white caption strip.",
+      "html": "<div class=\"ds-sold\"><b>Sold!</b><span>Rookie named all 4</span></div>",
+      "css": ".ds-sold{display:inline-grid;border-radius:8px;overflow:hidden;box-shadow:0 14px 36px -14px rgba(0,0,8,.7)}.ds-sold b{background:#E5243B;color:#FFFFFF;font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:800;font-size:46px;line-height:1;letter-spacing:.04em;text-transform:uppercase;padding:8px 18px 6px}.ds-sold span{background:#FFFFFF;color:#0E1033;font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:700;font-size:16px;line-height:1.2;letter-spacing:.03em;text-transform:uppercase;padding:6px 18px}"
+    },
+    {
+      "name": "On-air Clock",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Top-strip clock with lime progress bar.",
+      "html": "<div class=\"ds-clock\"><span class=\"ds-bar\"><i></i></span><b>0:05</b></div>",
+      "css": ".ds-clock{display:inline-flex;align-items:center;gap:9px;background:#0E1033;border:1px solid #2F3486;border-radius:8px;padding:6px 11px;min-height:44px;color:#FFFFFF}.ds-bar{width:70px;height:6px;border-radius:3px;background:#262A6E;overflow:hidden}.ds-bar i{display:block;height:100%;width:80%;background:#C6F432}.ds-clock b{font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:800;font-size:24px;line-height:1;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Flat bordered panel for modes, lobby and settings.",
+      "html": "<div class=\"ds-panel\"><h3>Daily blitz</h3><p>One lot a day. Name as many as you can in 60 seconds.</p></div>",
+      "css": ".ds-panel{background:#12154A;color:#FFFFFF;border:1px solid #2F3486;border-radius:12px;padding:16px 18px}.ds-panel h3{margin:0;font-family:\"Barlow Condensed\",\"Arial Narrow\",Arial,sans-serif;font-weight:800;font-size:25px;line-height:1.1}.ds-panel p{margin:4px 0 0;font-family:\"Barlow\",\"Helvetica Neue\",Arial,sans-serif;font-size:15px;color:#B8BCEB}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Live Broadcast",
+    "overview": "Every lot is a live sports broadcast. The world map is the field, lit on a cobalt stage; the players sit in a leaderboard tower like a race timing graphic; the lot arrives as a white lower-third caption that wipes in from the left; the decision moment is a navy control bar under it. The result lands as a broadcast graphic: a red SOLD bar stacked on a white caption strip, while the map reveals what fit. The whole game reads as one graphics package seen on television, not as a stack of quiz cards.\n\nThe world is grown-up and loud in the way a scoreboard is loud: saturated cobalt and indigo carry the field, white carries the text you must read, and a single electric lime marks what you can act on. Red is held back for the three moments that matter: Prove it, SOLD, and something going wrong. Numbers are condensed, heavy and tabular, because bids, clocks and scores are the drama. This replaces an earlier pale atlas-catalogue look that the owner rejected as plain and flat; pale paper backgrounds and the dark-blue-with-orange scheme are both off the table.",
+    "keyCharacteristics": [
+      "Cobalt map stage inside an indigo night frame, rounded 16px, with one soft drop shadow.",
+      "Broadcast graphics anatomy: timing tower, lower-third caption with a lime tab, navy control bar.",
+      "White caption panels with navy text sitting on dark surfaces.",
+      "Lime for your moves, red for Prove it and SOLD, four player colours for identity.",
+      "Barlow Condensed for anything a commentator would shout; Barlow for anything you read.",
+      "Square-ish radii (5 to 12px) and tabular numerals everywhere a number changes."
+    ],
+    "rules": [
+      {
+        "name": "The One Lime Rule",
+        "body": "Lime means \"you can act here or this is yours\". It never decorates; if a lime element cannot be tapped and is not your own state or the live clock, it should not be lime.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Is a Fill Rule",
+        "body": "Red as a background is #E5243B with white text; red as text or a mark on dark is #FF6B6B. Never swap them: white on #FF6B6B and #E5243B text on navy both fail contrast.",
+        "section": "colors"
+      },
+      {
+        "name": "The White Caption Rule",
+        "body": "Anything the player must read to make a decision (the lot, the SOLD sub-line, the map tooltip, the active tower row) is navy text on a white caption. Dark surfaces carry controls and supporting text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Shout and Read Rule",
+        "body": "Condensed is for what a commentator would say out loud: names, numbers, calls, headlines. Sentences a player reads at their own pace are set in Barlow, never condensed and never uppercase.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Shadow Rule",
+        "body": "There is one soft drop shadow, used only on things that float over the field. Cards inside a page do not get shadows; they get a 1px Rule border.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the map as the field: cobalt sea (#2B2F8E), near-white land ramp, cobalt borders, and nothing permanent covering North America, Europe or Asia.",
+      "**Do** put the tower bottom-left over the South Pacific on laptops and as a top strip on phones (720px and below).",
+      "**Do** set every lot as navy text on the white lower-third caption with the lime LOT tab.",
+      "**Do** use #E5243B for any red fill with white text and #FF6B6B for red text or marks on dark.",
+      "**Do** use Edge (#7A80D6) for input and outline borders so they keep 3:1 against Indigo Night.",
+      "**Do** use Barlow Condensed with tabular numerals for every changing number.",
+      "**Do** keep buttons and paddles at 44px minimum height.",
+      "**Do** honour reduced motion: the system setting and the in-game calm setting both switch off every animation and confetti."
+    ],
+    "donts": [
+      "**Don't** return to pale paper backgrounds or the atlas-catalogue card look this world replaced.",
+      "**Don't** use the dark-blue plus orange or warm-accent scheme; the owner ruled it out.",
+      "**Don't** use #FF3B3B as a fill; white text on it fails 4.5:1.",
+      "**Don't** use lime for decoration, illustration or inactive labels.",
+      "**Don't** add shadows to cards inside a page; only floating broadcast graphics get the drop shadow.",
+      "**Don't** set reading sentences in condensed uppercase.",
+      "**Don't** make it childish: no rounded bubbly shapes, cartoon icons or radii above 16px."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "cf5c307442a79264cbcbfb92379ee801820834f7513d1b756d5553147bf11d5e"
+  }
+}

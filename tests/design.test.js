@@ -7,9 +7,9 @@ const noOverflow=p=>p.evaluate(()=>document.documentElement.scrollWidth<=innerWi
  for(const [W,H] of [[1280,820],[720,900],[390,820]]){
   const p=await open(b,W,H);const t=`@${W}`;
   // Task 1: tokens and type
-  check(`paper background ${t}`,(await css(p,'body','backgroundColor'))==='rgb(227, 236, 230)',await css(p,'body','backgroundColor'));
-  check(`text font is Instrument Sans ${t}`,/Instrument Sans/.test(await css(p,'body','fontFamily')),await css(p,'body','fontFamily'));
-  check(`headline in Fraunces ${t}`,/Fraunces/.test(await css(p,'h1','fontFamily')),await css(p,'h1','fontFamily'));
+  check(`broadcast night background ${t}`,(await css(p,'body','backgroundColor'))==='rgb(11, 13, 46)',await css(p,'body','backgroundColor'));
+  check(`text font is Barlow ${t}`,/^Barlow,/.test(await css(p,'body','fontFamily')),await css(p,'body','fontFamily'));
+  check(`headline in Barlow Condensed ${t}`,/Barlow Condensed/.test(await css(p,'h1','fontFamily')),await css(p,'h1','fontFamily'));
   const bw=await p.evaluate(()=>[...document.querySelectorAll('.btn')].map(e=>parseFloat(getComputedStyle(e).borderTopWidth)));
   check(`no thick cartoon outlines on buttons ${t}`,bw.every(x=>x<=1.5),bw);
   const sh=await p.evaluate(()=>[...document.querySelectorAll('.btn,.panel')].map(e=>getComputedStyle(e).boxShadow).filter(s=>/rgb\(12, 26, 75\)/.test(s)));
@@ -17,15 +17,15 @@ const noOverflow=p=>p.evaluate(()=>document.documentElement.scrollWidth<=innerWi
   check(`no idle animations ${t}`,(await p.evaluate(()=>[...document.querySelectorAll('*')].filter(e=>{const a=getComputedStyle(e).animationName;return a&&a!=='none'&&/nudge|bob|wob/.test(a)}).length))===0);
   // Task 2: home
   const map=await rect(p,'#map');check(`home map is large ${t}`,map&&map.h>=(W<600?220:340),map);
-  const cap=await rect(p,'#ticker');check(`sample caption sits below the map, not over it ${t}`,cap&&map&&cap.y>=map.b-1,{cap,map});
+  const cap=await rect(p,'#ticker');check(`sample ticker sits below the map, not over it ${t}`,cap&&map&&cap.y>=map.b-1,{cap,map});
   check(`record row exists ${t}`,!!(await rect(p,'.record')));
   check(`no sideways scroll on home ${t}`,await noOverflow(p));
   await p.screenshot({path:`/tmp/ga_home_${W}.png`,fullPage:true});
   // Task 3: game screens
   await p.click('[data-solo=Rookie]');await p.waitForTimeout(400);
-  check(`lot rule in Fraunces ${t}`,/Fraunces/.test(await css(p,'.lot h2','fontFamily')));
-  const pads=await p.evaluate(()=>[...document.querySelectorAll('.pad')].map(e=>Math.round(e.getBoundingClientRect().top)));
-  check(`paddles on one row ${t}`,new Set(pads).size===1,pads);
+  check(`lot rule in Barlow Condensed ${t}`,/Barlow Condensed/.test(await css(p,'.lot h2','fontFamily')),await css(p,'.lot h2','fontFamily'));
+  const pads=await p.evaluate(()=>[...document.querySelectorAll('.pad')].map(e=>{const r=e.getBoundingClientRect(),m=document.getElementById('map').getBoundingClientRect();return [Math.round(r.top),Math.round(r.left),r.left>=m.left&&r.right<=m.right&&r.top>=m.top&&r.bottom<=m.bottom]}));
+  check(`players sit in a tower on the map ${t}`,pads.every(q=>q[2])&&(W>720?new Set(pads.map(q=>q[1])).size===1:new Set(pads.map(q=>q[0])).size===1),pads);
   await p.screenshot({path:`/tmp/ga_bid_${W}.png`});
   await prove(p);await p.waitForTimeout(400);await p.screenshot({path:`/tmp/ga_prove_${W}.png`});
   const fold=await rect(p,'[data-act=fold]'),inp=await rect(p,'#q');check(`"I can't" sits with the answer box ${t}`,fold&&inp&&Math.abs((fold.y+fold.h/2)-(inp.y+inp.h/2))<30||(fold&&inp&&fold.y>inp.b),{fold,inp});
@@ -36,7 +36,7 @@ const noOverflow=p=>p.evaluate(()=>document.documentElement.scrollWidth<=innerWi
   check(`missed list does not run under the button ${t}`,!list||!list.overlap,list);
   check(`no sideways scroll in game ${t}`,await noOverflow(p));
   // Task 4: map palette (sea colour behind land)
-  const sea=await p.evaluate(()=>getComputedStyle(document.getElementById('stage')).backgroundColor);check(`map sea is sea-glass ${t}`,sea==='rgb(191, 214, 208)',sea);
+  const sea=await p.evaluate(()=>getComputedStyle(document.getElementById('stage')).backgroundColor);check(`map sea is cobalt ${t}`,sea==='rgb(43, 47, 142)',sea);
   // Task 5: settings
   await p.click('#gear');await p.waitForTimeout(200);await p.screenshot({path:`/tmp/ga_settings_${W}.png`,fullPage:true});
   check(`settings panel is not cartoon ${t}`,parseFloat(await css(p,'.set','borderTopWidth'))<=1.5);
