@@ -146,3 +146,17 @@ Not used, though they fit:
 Not relevant here: Supabase and Context7.
 
 Want me to run Game Studio's UI and playtest skills and the Vercel guidelines review on the neon version, then show you what they find before changing anything?
+
+🔵 **You:** use gamestudio
+
+🟠 **Claude:** I ran Game Studio's game UI review and playtest on the neon version: played through matches at four screen sizes (1280×800 laptop, 1366×640 short laptop like a Chromebook, 390×844 phone, 360×640 small phone) and checked boot, bidding, proving, wrong answers, SOLD, winning the match, tabbing away, resizing and motion settings. No errors, it loads in about a second, and Next lot is always on screen. Nothing has been changed yet. Here's what it found, most important first:
+
+1. Winning the match has no real victory moment. It just says "You win the auction!" in the bottom bar, with the same list of countries as any other lot. A game needs a proper win (and lose) screen.
+2. On small phones (360×640) the bid buttons and Prove it are pushed below the bottom of the screen, so you have to scroll to play your turn.
+3. Switching tabs doesn't pause anything. In a solo game your clock keeps running while you're away, so you can lose your turn or a proof.
+4. No keyboard shortcuts for bidding. On a laptop you have to click or Tab to the bid buttons; keys like 1, 2, 3 to bid and P for Prove it would feel much more like a game.
+5. On short laptop screens (1366×640) the map is only about 270px tall, under half the screen, because the lot banner and control bar take the rest.
+6. The score in the player list is tiny squares, hard to read at a glance who's close to winning.
+7. Smaller things: about 52 frames per second with the spinning background and glowing map, which may stutter on school Chromebooks; the Leave button is a bit small to tap; the winning text reads oddly ("named the one country bid"); the zoom buttons are large on phones.
+
+Want me to fix all of these, or just some? I'll start once you say which.
