@@ -62,3 +62,19 @@ Decisions I made for you:
 - Mute and Remove stay in the chat's Players list only.
 
 The design plugin also wrote a DESIGN.md in the repo that records the colours, fonts and rules, so future changes keep the same look.
+
+🔵 **You:** still isnt really gamey
+
+🟠 **Claude:** (asked what would make it feel more like a game, which game it should feel like, whether to keep the look, and whether to mockup first)
+
+🔵 **You:** i want the entire ui to be indie game style like krillion but not even close / somewhat like krillion but totally different path / New gamey look / Mockup first
+
+🟠 **Claude:** I've updated the "Geo-Auction looks" mockup page with three new indie-game looks. Each shows the same moment as before (Shark just bid 6, your turn, five seconds left) on a laptop and a phone. The game itself hasn't changed yet.
+
+1. Tiny planet (the design plugin's pick): the whole game happens around a little planet that actually spins, made from the game's own world map, hanging in a dusk sky. Players orbit it as chips showing their bids, the lot hangs above like a hand-painted sign, and the clock is a ring that drains around the planet. Mint for your bids, coral for Prove it.
+2. Balloon climb: pixel art. You ride a hot-air balloon over a pixel world map, and every lot you win lifts you higher on an altitude meter. The lot and choices show in an RPG-style text box. Krillion dives down; this climbs up, so it's the closest to Krillion in spirit.
+3. The usual: the standard retro arcade look, with an 8-bit font, high-score table and bright arcade buttons.
+
+Krillion is pixel-art ocean diving, so none of these copies it. The fonts only show properly in the artifact, not in my local check.
+
+Which look do you want, or what would you change in one? Once you pick, I'll redo the whole game in it and update the live site and the artifact.
